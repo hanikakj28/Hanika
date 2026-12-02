@@ -1,0 +1,433 @@
+
+/* ===== GENERAL SETTINGS ===== */
+
+:root {
+    --theme-color: #3b82f6;
+    --background-color: #090d16;
+    --card-color: #111827;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: var(--background-color);
+    color: #f8fafc;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button, input {
+    font: inherit;
+}
+
+/* ===== NAVBAR ===== */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: rgba(9, 13, 22, 0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid #1e293b;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.logo span,
+.section-heading span {
+    color: var(--theme-color);
+}
+
+.navbar nav {
+    display: flex;
+    gap: 30px;
+}
+
+.navbar nav a {
+    color: #cbd5e1;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover {
+    color: var(--theme-color);
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* ===== HERO SECTION ===== */
+
+.hero {
+    min-height: 85vh;
+    padding: 100px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.branch-badge {
+    display: inline-block;
+    padding: 7px 16px;
+    border: 1px solid var(--theme-color);
+    border-radius: 30px;
+    color: var(--theme-color);
+    margin-bottom: 25px;
+    font-size: 13px;
+}
+
+.intro {
+    color: #94a3b8;
+    letter-spacing: 4px;
+    font-size: 14px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 8vw, 80px);
+    line-height: 1.15;
+    margin: 12px 0 20px;
+}
+
+.hero h1 span {
+    color: var(--theme-color);
+}
+
+.bio {
+    color: #94a3b8;
+    font-size: 18px;
+    max-width: 550px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 35px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    border: 1px solid var(--theme-color);
+}
+
+.primary {
+    background: var(--theme-color);
+    color: white;
+}
+
+.secondary {
+    color: var(--theme-color);
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px color-mix(in srgb, var(--theme-color), transparent 65%);
+}
+
+.hero-decoration {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.glow-circle {
+    width: 270px;
+    height: 270px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: radial-gradient(circle, var(--theme-color), #172554 65%, transparent 70%);
+    box-shadow: 0 0 80px color-mix(in srgb, var(--theme-color), transparent 65%);
+}
+
+.glow-circle span {
+    font-size: 100px;
+}
+
+/* ===== COMMON SECTIONS ===== */
+
+.section {
+    padding: 90px 10%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-label {
+    color: var(--theme-color);
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.section-heading h2 {
+    font-size: 38px;
+    margin: 10px 0;
+}
+
+.section-heading p:last-child {
+    color: #94a3b8;
+}
+
+/* ===== SKILLS ===== */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 18px;
+}
+
+.skill-card {
+    background: var(--card-color);
+    border: 1px solid #263449;
+    border-radius: 12px;
+    padding: 22px;
+    text-align: center;
+    color: #cbd5e1;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    border-color: var(--theme-color);
+    transform: translateY(-5px);
+    color: var(--theme-color);
+}
+
+/* ===== PROJECTS ===== */
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.project-card {
+    background: var(--card-color);
+    padding: 28px;
+    border-radius: 14px;
+    border: 1px solid #263449;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--theme-color);
+}
+
+.project-number {
+    color: var(--theme-color);
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.project-card h3 {
+    margin: 15px 0 10px;
+    font-size: 21px;
+}
+
+.project-card p {
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+/* ===== HOBBIES ===== */
+
+.hobbies-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 18px;
+}
+
+.hobby-card {
+    background: var(--card-color);
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #263449;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.hobby-card:hover {
+    border-color: var(--theme-color);
+    transform: translateY(-5px);
+}
+
+.hobby-card span {
+    font-size: 30px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+/* ===== ADD HOBBY ===== */
+
+.add-hobby-box {
+    max-width: 600px;
+    margin: 45px auto 0;
+    background: var(--card-color);
+    border: 1px solid #263449;
+    border-radius: 14px;
+    padding: 25px;
+    text-align: center;
+}
+
+.add-hobby-box p {
+    color: #94a3b8;
+    margin: 8px 0 20px;
+    font-size: 14px;
+}
+
+.add-hobby-form {
+    display: flex;
+    gap: 10px;
+}
+
+.add-hobby-form input {
+    flex: 1;
+    min-width: 0;
+    background: #090d16;
+    border: 1px solid #334155;
+    padding: 12px;
+    border-radius: 8px;
+    color: white;
+    outline: none;
+}
+
+.add-hobby-form input:focus {
+    border-color: var(--theme-color);
+}
+
+/* ===== FOOTER ===== */
+
+footer {
+    text-align: center;
+    padding: 35px 10%;
+    border-top: 1px solid #1e293b;
+    color: #94a3b8;
+}
+
+footer span {
+    color: var(--theme-color);
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 18px 0;
+}
+
+.social-links a:hover {
+    color: var(--theme-color);
+}
+
+.copyright {
+    font-size: 12px;
+    margin-top: 15px;
+}
+
+/* ===== MOBILE RESPONSIVENESS ===== */
+
+@media (max-width: 800px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding-top: 75px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero-decoration {
+        margin-top: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        padding: 16px 6%;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .navbar nav {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        padding: 20px;
+        background: var(--card-color);
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .navbar nav.active {
+        display: flex;
+    }
+
+    .hero {
+        padding: 70px 7%;
+    }
+
+    .section {
+        padding: 70px 7%;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .glow-circle {
+        width: 210px;
+        height: 210px;
+    }
+
+    .add-hobby-form {
+        flex-direction: column;
+    }
+}

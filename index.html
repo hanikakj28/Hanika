@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hanika | Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <a href="#about" class="logo">Hanika<span>.</span></a>
+
+        <nav id="navLinks">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#hobbies">Hobbies</a>
+        </nav>
+
+        <button class="menu-btn" id="menuBtn">☰</button>
+    </header>
+
+    <main>
+        <!-- Hero / About -->
+        <section id="about" class="hero">
+            <div class="hero-content">
+                <span class="branch-badge" id="branch"></span>
+
+                <p class="intro">HELLO, I'M</p>
+
+                <h1 id="name"></h1>
+
+                <p class="bio" id="bio"></p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn primary">View Projects</a>
+                    <a href="#hobbies" class="btn secondary">My Interests</a>
+                </div>
+            </div>
+
+            <div class="hero-decoration">
+                <div class="glow-circle">
+                    <span>👩‍💻</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="section">
+            <div class="section-heading">
+                <p class="section-label">WHAT I KNOW</p>
+                <h2>Skills & <span>Tools</span></h2>
+                <p>Technologies I'm learning and exploring.</p>
+            </div>
+
+            <div class="skills-grid" id="skillsGrid"></div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="section">
+            <div class="section-heading">
+                <p class="section-label">MY WORK</p>
+                <h2>Featured <span>Projects</span></h2>
+                <p>Some things I've been building and experimenting with.</p>
+            </div>
+
+            <div class="projects-grid" id="projectsGrid"></div>
+        </section>
+
+        <!-- Hobbies -->
+        <section id="hobbies" class="section">
+            <div class="section-heading">
+                <p class="section-label">BEYOND CODING</p>
+                <h2>Hobbies & <span>Interests</span></h2>
+                <p>A few things I enjoy doing.</p>
+            </div>
+
+            <div class="hobbies-grid" id="hobbiesGrid"></div>
+
+            <div class="add-hobby-box">
+                <h3>Add a new interest</h3>
+                <p>Type an emoji and hobby name, for example 🎸 Guitar.</p>
+
+                <div class="add-hobby-form">
+                    <input
+                        type="text"
+                        id="hobbyInput"
+                        placeholder="🎸 Guitar"
+                    >
+                    <button class="btn primary" id="addHobbyBtn">
+                        + Add Hobby
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>Designed & Built by <span id="footerName"></span></p>
+
+        <div class="social-links">
+            <a id="githubLink" href="#" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a id="linkedinLink" href="#" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        </div>
+
+        <p class="copyright">© 2026 All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
